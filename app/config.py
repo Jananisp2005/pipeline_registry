@@ -7,7 +7,7 @@ load_dotenv()
 class Settings:
     REGISTRY_URL = os.getenv(
         "REGISTRY_URL",
-        "http://localhost:8080/apis/registry/v3"
+        "http://localhost:8081/apis/registry/v3"
     )
 
     REGISTRY_TIMEOUT_SECONDS = float(
